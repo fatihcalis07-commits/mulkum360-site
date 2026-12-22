@@ -2,15 +2,25 @@
    Anahtar herkese açık (publishable) anahtardır; güvenlik RLS kurallarıyla sağlanır. */
 (function () {
   const dugme = document.getElementById('uyeAc'), kutu = document.getElementById('uyeKutu');
-  if (!dugme || !kutu || !window.supabase) return;
-  const sb = window.supabase.createClient('https://klnabwqduyavaqmbzxpo.supabase.co', 'sb_publishable_3eqaHNFBU3_r4WfYx_qvCg_DZfaor5c', { auth: { flowType: 'pkce' } });
+  if (!dugme || !kutu) return;
+  const ANAHTAR = 'sb-klnabwqduyavaqmbzxpo-auth-token';
+  let sb = null, yukleme = null;
   const el = (id) => document.getElementById(id);
   const hata = (m) => { el('uyeHata').textContent = m; };
+  // Giriş kitaplığı (215 KB) yalnız düğmeye basınca, Google'dan dönüşte ya da açık oturum varsa yüklenir
+  function hazirla() {
+    return (yukleme = yukleme || new Promise((tamam, olmadi) => {
+      const b = document.createElement('script'); b.src = 'supabase.js'; b.onload = tamam;
+      b.onerror = () => { yukleme = null; b.remove(); olmadi(new Error('yuklenemedi')); };
+      document.head.appendChild(b);
+    }).then(() => { sb = window.supabase.createClient('https://klnabwqduyavaqmbzxpo.supabase.co', 'sb_publishable_3eqaHNFBU3_r4WfYx_qvCg_DZfaor5c', { auth: { flowType: 'pkce' } }); sb.auth.onAuthStateChange((_, oturum) => ciz(oturum)); }));
+  }
+  const YUKLENEMEDI = 'Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.';
 
   function ciz(oturum) {
     const k = oturum && oturum.user;
     const ad = k ? (k.user_metadata && (k.user_metadata.full_name || k.user_metadata.name)) || k.email : '';
-    dugme.textContent = k ? 'Hesabım' : 'Giriş yap / Üye ol';
+    dugme.textContent = k ? 'Hesabım' : 'Giriş yap';
     el('uyeMisafir').hidden = !!k;
     el('uyeUye').hidden = !k;
     el('uyeAd').textContent = ad;
@@ -39,9 +49,11 @@
     }
   }
 
-  dugme.addEventListener('click', () => { hata(''); kutu.showModal(); bilgiYukle(); });
+  dugme.addEventListener('click', () => { hata(''); kutu.showModal(); hazirla().then(bilgiYukle).catch(() => hata(YUKLENEMEDI)); });
   el('uyeKapat').addEventListener('click', () => kutu.close());
   el('uyeGoogle').addEventListener('click', async () => {
+    hata('');
+    try { await hazirla(); } catch (_) { hata(YUKLENEMEDI); return; }
     const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname, queryParams: { prompt: 'select_account' } } });
     if (error) hata('Giriş başlatılamadı. Lütfen tekrar dene.');
   });
@@ -49,13 +61,14 @@
 
   const donus = new URLSearchParams(location.search);
   const dondu = donus.has('code') || donus.has('error');
-  sb.auth.onAuthStateChange((_, oturum) => ciz(oturum));
-  sb.auth.getSession().then(({ data }) => {
+  let oturumVar = false; try { oturumVar = !!localStorage.getItem(ANAHTAR); } catch (_) {}
+  if (!dondu && !oturumVar) return;
+  hazirla().then(() => sb.auth.getSession()).then(({ data }) => {
     ciz(data.session);
     if (!dondu) return;
     history.replaceState(null, '', location.pathname);
     if (!data.session) hata('Giriş tamamlanamadı. Lütfen tekrar dene.');
     kutu.showModal();
     bilgiYukle();
-  });
+  }).catch(() => { if (dondu) { hata(YUKLENEMEDI); kutu.showModal(); } });
 })();

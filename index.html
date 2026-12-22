@@ -3,185 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mülküm360: Hayalindekine bir adım</title>
-<meta name="description" content="Mülkünün değerini öğren, odanı yapay zekâyla döşe, fotoğraflarından tanıtım videosu hazırla.">
-<meta name="theme-color" content="#070F1D">
-<meta property="og:title" content="Mülküm360: Hayalindekine bir adım">
-<meta property="og:description" content="Mülkünün değerini öğren, odanı yapay zekâyla döşe, fotoğraflarından tanıtım videosu hazırla.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://mulkum360.com/">
-<meta name="twitter:card" content="summary_large_image">
+<title>Mülküm360: Mülkün ne kadar eder?</title>
+<meta name="description" content="Konumu ve metrekareyi gir, mülkünün fiyat aralığını gör, PDF değer raporunu al. Boş odanı yapay zekâyla döşe, fotoğraflarından tanıtım klibi hazırla.">
+<meta name="theme-color" content="#0B1B33">
 <link rel="canonical" href="https://mulkum360.com/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230B1B33'/><path d='M7 16 L16 8 L25 16' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M9 20 A7 7 0 0 0 23 20' fill='none' stroke='%23D8A94E' stroke-width='3'/></svg>">
-<link rel="stylesheet" href="assets/fonts/tektur.css">
-<link rel="stylesheet" href="assets/fonts/inter.css">
-<link rel="stylesheet" href="scrollcraft.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Mülküm360">
+<meta property="og:title" content="Mülküm360: Mülkün ne kadar eder?">
+<meta property="og:description" content="Konumu ve metrekareyi gir, mülkünün fiyat aralığını gör, PDF değer raporunu al. Boş odanı yapay zekâyla döşe, fotoğraflarından tanıtım klibi hazırla.">
+<meta property="og:url" content="https://mulkum360.com/">
+<meta property="og:image" content="https://mulkum360.com/assets/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="180x180" href="assets/ikon-180.png">
+<link rel="apple-touch-icon" href="assets/ikon-180.png">
+<link rel="preload" as="image" type="image/webp" href="assets/zum/5.webp" media="(min-width:761px)">
+<link rel="preload" as="image" type="image/webp" href="assets/zum/5-t.webp" media="(max-width:760px)">
+<link rel="preload" href="assets/fonts/archivo-m-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!(navigator.connection&&navigator.connection.saveData))document.documentElement.classList.add('zum')</script>
 <link rel="stylesheet" href="stil.css">
-<noscript><style>[data-sc-in],[data-sc-stagger] > *{opacity:1!important;transform:none!important}[data-sc-reveal]{clip-path:none!important}</style></noscript>
 </head>
 <body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust"><div class="ic">
+  <a class="marka" href="./"><img src="assets/logo.webp" width="256" height="256" alt="">mülküm360</a>
+  <nav aria-label="Bölümler"><a href="#rapor">Değer raporu</a><a href="#oda">Oda döşeme</a><a href="#klip">Tanıtım klibi</a><a href="#sorular">Sorular</a><a href="emlakci.html">Emlak ofisleri</a></nav>
+  <button type="button" class="dugme cizgili" id="uyeAc">Giriş yap</button>
+</div></header>
+<main id="icerik">
 
-<span data-sc-progress></span>
-<div class="sc-grain" aria-hidden="true"></div>
-<div class="folio" id="folio" aria-hidden="true"><span class="folio__ad" id="folioAd">Kapak</span></div>
+<section class="kahraman" aria-labelledby="baslik"><div class="sahne">
+  <div class="uydu"><picture><source media="(max-width:760px)" srcset="assets/gorsel/uydu-telefon.webp" width="1555" height="1134"><img src="assets/gorsel/uydu-genis.webp" width="2210" height="1512" alt="Bir mahallenin uydu görüntüsü, bir yapı altın çizgiyle işaretli" fetchpriority="high"></picture><svg aria-hidden="true" viewBox="0 0 1364 840"><path pathLength="1" d="M649.3 417.3L668.0 399.3L710.0 421.3L690.0 444.7Z"/><circle cx="649.3" cy="417.3" r="2.1"/><circle cx="668.0" cy="399.3" r="2.1"/><circle cx="710.0" cy="421.3" r="2.1"/><circle cx="690.0" cy="444.7" r="2.1"/></svg></div>
+  <canvas aria-hidden="true"></canvas>
+  <div class="etiket"><span>Örnek: 3+1, 120 m², Kadıköy</span><b>22.700.000 TL</b><svg aria-hidden="true" viewBox="0 0 258 30"><path d="M2 13.5H256M2.0 5v17M23.2 9v9M44.3 9v9M65.5 9v9M86.7 9v9M107.8 9v9M129.0 5v17M150.2 9v9M171.3 9v9M192.5 9v9M213.7 9v9M234.8 9v9M256.0 5v17" fill="none" stroke="#8795A9" stroke-width="1.3"/><path d="M191.8 3v22" stroke="#C48A2C" stroke-width="5" stroke-linecap="round"/></svg><div><span>19.300.000 TL<br>hızlı satış</span><span style="text-align:right">23.850.000 TL<br>sabırlı satış</span></div></div>
+  <div class="ic">
+    <h1 id="baslik">Mülkün ne kadar eder?</h1>
+    <p class="giris">Konumu ve metrekareyi gir. Bölgendeki fiyatlara göre değer aralığını gör, PDF raporunu al.</p>
+    <p class="eylemler"><a class="dugme ters" href="#haber">Açılınca haber ver</a><a class="dugme cizgili" href="#rapor">Örnek raporu gör</a></p>
+    <p class="not">Yakında Google Play’de</p>
+  </div>
+  <p class="olcek" aria-hidden="true"><span>Görüş alanı</span><b></b><span class="ipucu">Yaklaşmak için kaydır</span></p>
+  <small class="kaynak">© Mapbox © Maxar</small>
+</div></section>
 
-<main id="top">
+<section class="bolum beyaz" id="rapor"><div class="ic rapor">
+  <figure class="sayfalar"><img src="assets/gorsel/rapor-kapak.webp" width="910" height="1287" loading="lazy" alt="Örnek raporun kapağı: uydu görüntüsü, 22.700.000 TL tahmini değer ve fiyat cetveli"><img src="assets/gorsel/rapor-fiyat.webp" width="910" height="1287" loading="lazy" alt="Örnek raporun fiyat analizi sayfası"></figure>
+  <div>
+    <h2>Rakamın yanında dayanağı da yazar</h2>
+    <p class="giris">Altı sayfalık raporu telefonunda aç, PDF olarak kaydet ya da paylaş.</p>
+    <dl class="icerik">
+      <div><dt>Fiyat aralığı</dt><dd>Hızlı, orta ve sabırlı satış için üç hedef fiyat</dd></div>
+      <div><dt>Kira geliri</dt><dd>Tahmini aylık kira ve geri dönüş süresi</dd></div>
+      <div><dt>Konum</dt><dd>Uydu görüntüsü, parsel sınırı ve çevredeki önemli yerler</dd></div>
+      <div><dt>Deprem ve yapı</dt><dd>Bina yaşına göre geçerli yönetmelik bilgisi</dd></div>
+      <div><dt>Yöntem</dt><dd>Hangi verinin kullanıldığı ve hesabın nasıl yapıldığı</dd></div>
+    </dl>
+    <p class="not">Örnek rapordur, taşınmaz bilgileri temsilidir. Değerler istenen fiyatlara dayalı tahmindir; satış süresi garanti edilmez.</p>
+  </div>
+</div></section>
 
-  <!-- KAPAK: yazı sayfası. Medya yok, zemin kâğıt. -->
-  <header class="ust" id="ust">
-    <a class="ust__marka" href="#top" aria-label="Mülküm360 ana sayfa">
-      <img src="assets/logo.webp" width="256" height="256" alt="" class="marka__logo">
-      <span class="marka__ad">mülküm<b>360</b></span>
-    </a>
-    <nav class="ust__menu" aria-label="Bölümler">
-      <a href="#inis">Konum</a><a href="#degerleme">Değerleme</a><a href="#deko">Deko</a><a href="#video">Video</a><a href="#guven">Güven</a>
-    </nav>
-    <button type="button" class="eylem eylem--kucuk" id="uyeAc" style="border:0;cursor:pointer;font-family:inherit">Giriş yap / Üye ol</button>
-  </header>
+<section class="bolum" id="nasil"><div class="ic adimlar">
+  <div>
+    <h2>Üç adımda değer raporu</h2>
+    <ol>
+      <li><h3>Türünü seç</h3><p>Konut, arsa ya da iş yeri. Satılık veya kiralık.</p></li>
+      <li><h3>Yerini göster</h3><p>İl, ilçe ve mahalleyi seç. İstersen ada ve parseli gir, sınırı uydu görüntüsünde çizelim.</p></li>
+      <li><h3>Özelliklerini gir</h3><p>Metrekare, oda sayısı, kat ve bina yaşı. Raporun hazır.</p></li>
+    </ol>
+  </div>
+  <figure class="telefonlar"><img src="assets/gorsel/tel-konum.webp" width="640" height="1313" loading="lazy" alt="Uygulamada konum seçme ekranı"><img src="assets/gorsel/tel-rapor.webp" width="640" height="1313" loading="lazy" alt="Uygulamada rapor sonucu ekranı"></figure>
+</div></section>
 
-  <section class="kapak" data-bolum="Kapak" id="kapak">
-    <div class="kapak__zemin" aria-hidden="true"><img src="assets/inis/38.webp" width="840" height="840" alt=""></div>
-    <div class="kapak__perde" aria-hidden="true"></div>
-    <div class="kapak__cerceve" aria-hidden="true"></div>
-    <div class="sc-wrap kapak__ic">
-      <div class="kapak__sol">
-        <p class="kapak__ust" data-giris="0">Değerleme · Deko · Video</p>
-        <h1 class="kapak__baslik" data-giris="1">Hayalindekine<br><em>bir adım.</em></h1>
-        <p class="kapak__alt" data-giris="2">Mülkünün değerini öğren, odanı yapay zekâyla döşe, fotoğraflarından tanıtım videosu hazırla.</p>
-        <p class="kapak__eylem" data-giris="3"><a class="eylem" href="#kunye">Yakında açılıyor</a><a class="ikinci" href="#inis">Neler var <span aria-hidden="true">↓</span></a></p>
-      </div>
-    </div>
-    <div class="kapak__kaydir" aria-hidden="true"><span>Kaydır</span><i></i></div>
-  </section>
+<section class="bolum koyu" id="oda"><div class="ic">
+  <div class="oda-bas"><h2>Boş odayı<br>döşenmiş gör</h2><p class="giris">Odanın fotoğrafını yükle, Modern, Klasik, İskandinav ya da Rustik tarzı seç. Yapay zekâ aynı odayı döşesin.</p></div>
+  <div class="kars"><img src="assets/gorsel/oda-once.webp" srcset="assets/gorsel/oda-once-900.webp 900w, assets/gorsel/oda-once.webp 1600w" sizes="(max-width:760px) 135vw, 1200px" width="1600" height="1200" loading="lazy" alt="Boş salon"><img src="assets/gorsel/oda-sonra.webp" srcset="assets/gorsel/oda-sonra-900.webp 900w, assets/gorsel/oda-sonra.webp 1600w" sizes="(max-width:760px) 135vw, 1200px" width="1600" height="1200" loading="lazy" alt="Aynı salonun döşenmiş hâli"><i></i><span>Önce</span><span>Sonra</span><input type="range" min="0" max="100" value="50" aria-label="Önce ve sonra görüntüsünü karşılaştır"></div>
+  <p class="not">Temsili örnek. Mobilyalar yapay zekâ ile eklenir, gerçekte odada yoktur.</p>
+</div></section>
 
-  <!-- Yetenek şeridi: yalnız uygulamada olan dört şey, sayı yok -->
-  <section class="serit" aria-label="Neler var">
-    <div class="sc-wrap serit__ic" data-sc-in data-sc-stagger="70">
-      <div><b>01</b><h3>Değerleme</h3><p>Emlak ve vasıta için fiyat aralığı.</p></div>
-      <div><b>02</b><h3>Değer raporu</h3><p>Kaynağı yazılı PDF rapor.</p></div>
-      <div><b>03</b><h3>MülkümDeko</h3><p>Oda fotoğrafını yapay zekâyla döşe.</p></div>
-      <div><b>04</b><h3>MülkümKlip</h3><p>Fotoğraflarından tanıtım videosu.</p></div>
-    </div>
-  </section>
+<section class="bolum beyaz" id="klip"><div class="ic klip">
+  <div>
+    <h2>Fotoğraflarından tanıtım klibi</h2>
+    <p class="giris">Fotoğraflarını seç, dikey tanıtım videon telefonunda hazırlansın.</p>
+    <ul><li>Fotoğraf turu ücretsizdir.</li><li>Telefonuna kaydet, WhatsApp ve Instagram’da paylaş.</li><li>Yapay zekâ seslendirmesi ekleyebilirsin (1 kredi).</li></ul>
+  </div>
+  <video src="assets/gorsel/klip.mp4" poster="assets/gorsel/klip.webp" width="720" height="1280" controls muted loop playsinline preload="none" aria-label="Örnek tanıtım klibi, sessiz"></video>
+</div></section>
 
-  <!-- BÖLÜM I: uydudan sokağa. Tek iniş; sayfanın zirvesi. -->
-  <section class="b b1" data-sc-act="pin" data-sc-span="4.4" data-bolum="I. Uydudan sokağa" id="inis">
-    <div data-sc-stage class="inis">
-      <canvas data-sc-sequence="assets/inis/{i}.webp:56:1" width="840" height="840" aria-hidden="true"></canvas>
-      <div class="sc-scrim sc-scrim--lead" aria-hidden="true"></div>
+<section class="bolum" id="sorular"><div class="ic sorular">
+  <h2>Sık sorulanlar</h2>
+  <div><details><summary>Ne zaman açılıyor?</summary><p>Uygulama Google Play’de test aşamasında. Açılış tarihini duyuracağız; haber almak istersen aşağıdan bize yazabilirsin.</p></details><details><summary>Rapor ücretli mi?</summary><p>Bir rapor 1 kredi. Yeni üyeye 1 kredi hediye edilir. Sonrası için kredi paketleri uygulamada, ödeme Google Play üzerinden yapılır.</p></details><details><summary>Fiyat nasıl hesaplanıyor?</summary><p>Aynı türdeki mülkler için mahalle verisi, yoksa ilçe verisi kullanılır. Hesap istenen fiyatlara dayanır, gerçekleşen satış fiyatı bundan farklı olabilir. Yeterli veri yoksa rakam üretilmez.</p></details><details><summary>Bankaya ya da mahkemeye verebilir miyim?</summary><p>Hayır. Rapor bilgilendirme amaçlıdır. Bu işlemler için SPK lisanslı değerleme raporu gerekir.</p></details><details><summary>Oda görselini ilanda kullanabilir miyim?</summary><p>Kullanırsan görselin yapay zekâ ile hazırlandığını belirtmelisin. Mobilyalar gerçekte odada yoktur.</p></details><details><summary>Hesabımı nasıl silerim?</summary><p>Uygulamada Hesabım ekranından silebilirsin. Uygulamaya giremiyorsan <a href="gizlilik.html#hesap-silme">hesap silme</a> bölümündeki adreslerden yaz.</p></details></div>
+</div></section>
 
-      <div class="olcek" aria-hidden="true">
-        <span class="olcek__e">Görüş alanı</span>
-        <span class="olcek__d" id="olcekDeger">10.000 km</span>
-        <span class="olcek__ray"><i id="olcekRay"></i></span>
-      </div>
-
-      <div class="isaret" aria-hidden="true">
-        <span class="isaret__halka"></span>
-        <span class="isaret__yazi">Yaklaşık konum</span>
-      </div>
-      <div class="inis__ort" aria-hidden="true"></div>
-      <p class="sc-copy sc-copy--lead inis__soz" data-sc-cue="0.2 0.46">Önce ülke.</p>
-      <p class="sc-copy sc-copy--lead inis__soz" data-sc-cue="0.4 0.68">Sonra şehir, mahalle, sokak.</p>
-      <div class="sc-copy sc-copy--lead inis__son" data-sc-cue="0.8">
-        <h2 class="sc-display sc-display--md">Değer, konumdan başlar.</h2>
-        <p class="sc-body">Konum, adresten ya da ada ve parselden bulunur. Adresten bulunan konum yaklaşık olarak işaretlenir.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="b b3" data-bolum="II. Değerleme" id="degerleme">
-    <div class="sc-wrap duzen duzen--liste">
-      <div class="metin sc-stack" data-sc-in>
-        <h2 class="sc-display sc-display--md">Değerleme: ne kadar eder?</h2>
-        <p class="sc-body">Değerleme bilgilendirme amaçlıdır; SPK lisanslı değerleme raporunun yerine geçmez.</p>
-      </div>
-      <ol class="madde" data-sc-in data-sc-stagger="70">
-        <li><h3>Bilgileri gir.</h3><p>Emlakta il, ilçe, mahalle ve metrekare; vasıtada marka, model ve yıl.</p></li>
-        <li><h3>Fiyat aralığını gör.</h3><p>Kısa, orta ve uzun vade için hedef fiyatlar. Satış süresi garanti edilmez.</p></li>
-        <li><h3>Raporunu al.</h3><p>Tek rapor satın al ya da kredi kullan; PDF olarak kaydet ve paylaş.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="b b2 kagit" data-bolum="III. Deko" id="deko">
-    <div class="sc-wrap duzen duzen--liste">
-      <div class="metin sc-stack" data-sc-in>
-        <h2 class="sc-display sc-display--md">MülkümDeko: boş odayı döşenmiş gör.</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:.75rem;max-width:52rem;margin:2rem auto 0"><figure style="margin:0"><img src="assets/ekran/deko-once.webp" width="1600" height="1200" loading="lazy" alt="Temsili örnek, önce: yapay zekâyla üretilmiş oda" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="text-align:center;margin-top:.4rem">Önce</figcaption></figure><figure style="margin:0"><img src="assets/ekran/deko-sonra.webp" width="1600" height="1200" loading="lazy" alt="Temsili örnek, sonra: yapay zekâyla üretilmiş oda" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption style="text-align:center;margin-top:.4rem">Sonra</figcaption></figure></div>
-      </div>
-      <ol class="madde" data-sc-in data-sc-stagger="70">
-        <li><h3>Fotoğrafını yükle.</h3><p>İlan açman gerekmez; Stüdyo'ya odanın fotoğrafını ekle.</p></li>
-        <li><h3>Tarzını seç.</h3><p>Yapay zekâ odayı seçtiğin tarzda döşer.</p></li>
-        <li><h3>Görsel temsilidir.</h3><p>Mobilyalar gerçekte yoktur; görsel “yapay zekâyla oluşturuldu” uyarısıyla paylaşılmalıdır.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="b b4" data-bolum="IV. Video" id="video">
-    <div class="sc-wrap duzen duzen--liste">
-      <div class="metin sc-stack" data-sc-in>
-        <h2 class="sc-display sc-display--md">MülkümKlip: fotoğraflarından tanıtım videosu.</h2>
-        <figure class="ekran" style="margin-top:2rem"><video src="assets/ekran/video-ornek.mp4" poster="assets/ekran/deko-sonra.webp" width="720" height="1280" controls muted loop playsinline preload="none" style="display:block;width:100%;height:auto" aria-label="Temsili tanıtım videosu örneği"></video></figure>
-      </div>
-      <ol class="madde" data-sc-in data-sc-stagger="70">
-        <li><h3>Fotoğraf turu ücretsiz.</h3><p>Fotoğrafların marka kapağıyla akar; telefonunda hazırlanır.</p></li>
-        <li><h3>Kaydet ve paylaş.</h3><p>Telefona kaydet, WhatsApp ve Instagram'da paylaş.</p></li>
-        <li><h3>Yapay zekâ videoları yakında.</h3><p>Fotoğraftan hareketli klip ve drone görünümü.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- BÖLÜM V: güven. Yazı, boşluk ve ince çizgiler; kart yok. -->
-  <section class="b b5 kagit" data-bolum="V. Güven" id="guven">
-    <div class="sc-wrap duzen duzen--liste">
-      <div class="metin sc-stack" data-sc-in>
-        <h2 class="sc-display sc-display--md">Güven: yapılanlar kadar yapılmayanlar da yazılı.</h2>
-      </div>
-      <ol class="madde" data-sc-in data-sc-stagger="70">
-        <li><h3>Ödeme mağazadan.</h3><p>Satın alımlar uygulama mağazasının ödeme sistemiyle yapılır.</p></li>
-        <li><h3>Rakam, kaynağıyla gelir.</h3><p>Değerleme hangi veriden hesaplandığını söyler. Fiyatlar hedeftir; satış süresi garanti edilmez.</p></li>
-        <li><h3>Yapay zekâ işaretlidir.</h3><p>Yapay zekâ ile üretilen görsel ve videolar uyarıyla gösterilir ve gerçeği birebir yansıtmayabilir.</p></li>
-        <li><h3>Konum dürüst gösterilir.</h3><p>Adresten bulunan konum yaklaşık olarak işaretlenir; tek bir binayı kesinmiş gibi göstermez.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- KÜNYE: kapanış. Küçük yazı, eylem akan yazının içinde. -->
-  <section class="kunye" data-bolum="Künye" id="kunye">
-    <div class="sc-wrap kunye__ic">
-      <p class="kunye__soz" data-sc-in>Hayalindekine bir adım.</p>
-      <p class="kunye__yazi" data-sc-in>Mülküm360; değerleme, MülkümDeko ve MülkümKlip araçlarını sunan bir uygulamadır. Yakında Google Play ve App Store'da. İlan yayınlama hizmeti şu an sunulmamaktadır.</p>
-      <nav class="kunye__alt" data-sc-in aria-label="Bağlantılar"><a href="gizlilik.html">Gizlilik politikası</a><a href="tel:+905426891982">+90 542 689 19 82</a><span>mulkum360.com</span></nav>
-      <p class="kunye__kucuk" data-sc-in>Uydu görüntüleri © Mapbox © OpenStreetMap. © 2026 Mülküm360</p>
-    </div>
-  </section>
-
+<section class="bolum koyu" id="haber"><div class="ic">
+  <div class="haber">
+    <div><h2>Açılınca ilk sen öğren</h2><p class="giris">WhatsApp’tan hazır mesajı gönder, uygulama yayına girince sana yazalım.</p></div>
+    <div><a class="dugme ters" href="https://wa.me/905426891982?text=Merhaba%2C%20M%C3%BClk%C3%BCm360%20hakk%C4%B1nda%20WhatsApp%27tan%20bilgi%20ve%20duyuru%20almak%20istiyorum.">WhatsApp’tan haber al</a><p class="not">Hazır mesajı göndererek Mülküm360’tan WhatsApp üzerinden bilgi ve duyuru almayı kabul edersin. İstediğin zaman “DUR” yazarak çıkabilirsin. Numaran yalnız bu amaçla kullanılır. <a href="gizlilik.html#whatsapp">Gizlilik politikası</a></p></div>
+  </div>
+  <div class="ofis"><div><h3>Emlak ofisin mi var?</h3><p>Müşterine rapor, döşenmiş oda ve klip hazırla.</p></div><a class="dugme cizgili" href="emlakci.html">Ofisler için</a></div>
+</div></section>
 </main>
+<footer class="alt"><div class="ic">
+  <a href="gizlilik.html">Gizlilik politikası</a><a href="gizlilik.html#hesap-silme">Hesap silme</a><a href="emlakci.html">Emlak ofisleri</a><a href="mailto:mulkum360@gmail.com">mulkum360@gmail.com</a><a href="tel:+905426891982">+90 542 689 19 82</a>
+  <p>Değerlemeler istenen fiyatlara dayalı tahmindir, SPK lisanslı değerleme raporu değildir. İlan yayınlama hizmeti şu an sunulmuyor. Uydu görüntüleri © Mapbox © Maxar © OpenStreetMap. ©&nbsp;2026&nbsp;Mülküm360</p>
+</div></footer>
 
-<dialog id="uyeKutu" aria-labelledby="uyeBaslik" style="margin:auto;width:min(22rem,calc(100vw - 2rem));border:0;border-radius:16px;padding:1.5rem;background:#fff;color:#0b1b33;text-align:center">
-  <h2 id="uyeBaslik" style="margin:0 0 .5rem;font-size:1.3rem">Mülküm360 hesabı</h2>
+<dialog id="uyeKutu" aria-labelledby="uyeBaslik">
+  <h2 id="uyeBaslik">Mülküm360 hesabı</h2>
   <div id="uyeMisafir">
-    <p style="margin:0 0 1rem">Google hesabınla üye ol ya da giriş yap.</p>
-    <button type="button" id="uyeGoogle" style="width:100%;padding:.8rem;border:1px solid #c9ccd3;border-radius:10px;background:#fff;color:#0b1b33;font:600 1rem/1.2 inherit;cursor:pointer">Google ile devam et</button>
-    <p style="margin:.75rem 0 0;font-size:.8rem">Devam ederek <a href="gizlilik.html" style="color:inherit">gizlilik politikasını</a> okuduğunu kabul edersin.</p>
+    <p>Google hesabınla üye ol ya da giriş yap.</p>
+    <button type="button" class="dugme" id="uyeGoogle">Google ile devam et</button>
+    <p class="not">Devam ederek <a href="gizlilik.html">gizlilik politikasını</a> okuduğunu kabul edersin.</p>
   </div>
   <div id="uyeUye" hidden>
-    <p style="margin:0 0 .25rem"><b id="uyeAd"></b></p><p id="uyeEposta" style="margin:0 0 .75rem;font-size:.85rem;color:#5b6475"></p>
-    <p style="margin:0 0 .25rem">Kredi bakiyen: <b id="uyeKredi"></b></p>
-    <p style="margin:0 0 .5rem">Raporların: <b id="uyeRapor"></b></p>
-    <ul id="uyeHareket" style="list-style:none;margin:0 0 .75rem;padding:0;font-size:.8rem;color:#5b6475"></ul>
-    <p style="margin:0 0 1rem">Hesabın hazır. Uygulama yakında Google Play ve App Store'da.</p>
-    <button type="button" id="uyeCikis" style="padding:.6rem 1.2rem;border:1px solid #c9ccd3;border-radius:10px;background:#fff;color:#0b1b33;cursor:pointer">Çıkış yap</button>
+    <p><b id="uyeAd"></b><br><span id="uyeEposta"></span></p>
+    <p style="margin-top:14px">Kredi bakiyen: <b id="uyeKredi"></b><br>Raporların: <b id="uyeRapor"></b></p>
+    <ul id="uyeHareket"></ul>
+    <p style="margin-top:14px">Hesabın hazır. Uygulama yakında Google Play’de.</p>
+    <button type="button" class="dugme sade" id="uyeCikis">Çıkış yap</button>
   </div>
-  <p id="uyeHata" role="alert" style="color:#b3261e;margin:.75rem 0 0"></p>
-  <button type="button" id="uyeKapat" style="margin-top:.75rem;border:0;background:none;color:#5b6475;cursor:pointer">Kapat</button>
+  <p id="uyeHata" role="alert"></p>
+  <button type="button" class="dugme sade" id="uyeKapat">Kapat</button>
 </dialog>
-
-<script src="scrollcraft.js"></script>
-<script src="sayfa.js"></script>
-<script src="supabase.js"></script>
-<script src="uye.js"></script>
-<script>ScrollCraft.mount(document.body);</script>
+<script src="zum.js" defer></script>
+<script src="site.js" defer></script>
+<script src="uye.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mulkum360.com/sitemap.xml
